@@ -26,7 +26,7 @@
   {
     "title": "ReelCache: An Efficient KV Cache Compression System for Long Video Generation",
     "authors": "T. Wang, D. Yu, Z. Ren, J. Zhang, L. Shangguan",
-    "venue": "under review at MLSys 2027",
+    "venue": "Under review",
     "group": "Under review",
     "paper_url": null,
     "code_url": null
@@ -34,7 +34,7 @@
   {
     "title": "Predict, Reuse, and Repair: Accelerating Dynamic Sparse Attention for Long-Context LLM Decoding",
     "authors": "T. Wang, G. Rattihalli, A. Dhakal, J. Li, Z. Ren, D. Milojicic, L. Shangguan",
-    "venue": "under review at ICLR 2027",
+    "venue": "Under review",
     "group": "Under review",
     "paper_url": null,
     "code_url": null
